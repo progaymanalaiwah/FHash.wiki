@@ -25,3 +25,7 @@
 **-t**   HASH, --hash=HASH  Add Type Hash default MD5
 
 **-s**   SAVE, --save=SAVE  Save Hash File In FHash.txt
+
+### Example : 
+
+python FHash.py -f NameFile.txt -h sha1 -s hash.txt
